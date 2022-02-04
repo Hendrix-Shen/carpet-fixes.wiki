@@ -1,4 +1,4 @@
-# CarpetDownloading https://services.gradle.org/distributions/gradle-7.3-bin.zip
+# carpet-fixes SettingsDownloading https://services.gradle.org/distributions/gradle-7.3-bin.zip
 ...........10%...........20%...........30%...........40%...........50%...........60%...........70%...........80%...........90%...........100%
 
 Welcome to Gradle 7.3!
@@ -28,18 +28,18 @@ Loom is applying dependency data manually to publications instead of using a sof
 > Task :configureLaunch
 
 > Task :runServer
-[07:19:33] [main/INFO] (FabricLoader/GameProvider) Loading Minecraft 22w05a with Fabric Loader 0.12.12
-[07:19:34] [main/INFO] (FabricLoader) Loading 6 mods:
+[07:28:15] [main/INFO] (FabricLoader/GameProvider) Loading Minecraft 22w05a with Fabric Loader 0.12.12
+[07:28:15] [main/INFO] (FabricLoader) Loading 6 mods:
 	- carpet 1.4.58
 	- carpet-fixes 22w05a-1.6.0+v220204
 	- fabricloader 0.12.12
 	- java 17
 	- lazydfu 0.1.2
 	- minecraft 1.18.2-alpha.22.5.a
-[07:19:34] [main/WARN] (FabricLoader/Metadata) Mod `carpet-fixes` (22w05a-1.6.0+v220204) does not respect SemVer - comparison support is limited.
-[07:19:34] [main/INFO] (FabricLoader/Mixin) SpongePowered MIXIN Subsystem Version=0.8.4 Source=file:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.10.7+mixin.0.8.4/7a4ca9d54d9ae564dea0363d668036a8420ed9b8/sponge-mixin-0.10.7+mixin.0.8.4.jar Service=Knot/Fabric Env=SERVER
-[07:19:34] [main/INFO] (FabricLoader/Mixin) Loaded Fabric development mappings for mixin remapper!
-[07:19:34] [main/INFO] (FabricLoader/Mixin) Compatibility level set to JAVA_16
+[07:28:15] [main/WARN] (FabricLoader/Metadata) Mod `carpet-fixes` (22w05a-1.6.0+v220204) does not respect SemVer - comparison support is limited.
+[07:28:15] [main/INFO] (FabricLoader/Mixin) SpongePowered MIXIN Subsystem Version=0.8.4 Source=file:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.10.7+mixin.0.8.4/7a4ca9d54d9ae564dea0363d668036a8420ed9b8/sponge-mixin-0.10.7+mixin.0.8.4.jar Service=Knot/Fabric Env=SERVER
+[07:28:15] [main/INFO] (FabricLoader/Mixin) Loaded Fabric development mappings for mixin remapper!
+[07:28:15] [main/INFO] (FabricLoader/Mixin) Compatibility level set to JAVA_16
 # carpet-fixes Settings
 ## armorStandMissingFunctionalityFix
 Fixes ArmorStands losing functionality due to 'optimizations'  
@@ -1186,6 +1186,4 @@ Fixes [MC-226961](https://bugs.mojang.com/browse/MC-226961)
 * Required options: `true`, `false`  
 * Categories: `BUGFIX`, `RECOMMENDED`  
   
-Deprecated Loom APIs were used in this build, making it incompatible with future versions of Loom. Use Gradle warning modes to control the verbosity of the warnings.
-
 
