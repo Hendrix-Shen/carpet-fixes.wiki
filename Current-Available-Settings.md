@@ -1,4 +1,4 @@
-Carpet Fixes Settings
+# Carpet Fixes Settings
 ## armorStandMissingFunctionalityFix
 Fixes ArmorStands losing functionality due to 'optimizations'  
 The marker tag while still prevent interaction though  
